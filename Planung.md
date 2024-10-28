@@ -24,7 +24,7 @@ Webpage "Solar System" Hier sind alle Planeten von unserem Sonnensystem aufgelis
 
 
 ## 3 Videoplanung
-Ich plane wie ich mein Video drehen will und mit was. Ich habe mich mit einer App auf dem Desktop entschieden.
+Ich plane wie ich mein Video drehen will und mit was. Ich habe mich mit einer App auf dem Desktop entschieden. Ich benutze die App SpaceEngine auf Steam, ich zoome vom Universum bis zur Erde und nehme es mit einem Aufnahmeprogramm wie Geforce Now auf. Schlussendlich schneide ich das Video mit Microsoft Clipchamp
 
 ## 4 Erstellung des Videos
 Das Video wird gefilmt und geschnitten. Danach kommen Musik, Texte und Effekte hinzu, damit das Video am Ende genau so aussieht, wie geplant.
@@ -33,4 +33,4 @@ Das Video wird gefilmt und geschnitten. Danach kommen Musik, Texte und Effekte h
 Ich habe bereits eine Skizze auf Draw.io und ich überlege wie ich es mit React umsetzen will.
 
 ## 6 Erstellung der Website
-Ich erstelle die Website.
+Ich erstelle die Website. Und der Fortschritt wird im Journal aufgezeichnet.
