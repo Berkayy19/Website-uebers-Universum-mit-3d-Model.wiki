@@ -8,7 +8,7 @@
 |     6               |     Erstellung der Website        |
 
 ## 1 Planung
-In der Planung lege ich fest, was ich genau machen soll. Ich mache eine Website zu unserem Solarsystem und der Erde mit einem Video.
+In der Planung lege ich fest, was ich genau machen soll. Ich mache eine Website zu unserem Solarsystem und der Erde mit einem Video. Ausserdem will ich ein 3d Model der Erde in meiner Website implementieren.
 
 ## 2 Wireframe
 Ich mache das Wireframe auf Draw.io, ich mache eine Skizze zu jeder Seite meiner Website
