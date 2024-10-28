@@ -19,7 +19,7 @@ Webpage "Galaxy" in der man vom Universum bis zur Erde hereinzoomen kann
 Webpage "Erde" Hier hat es ein 3d Model der Erde, man kann es auch rotieren 
 ![image](https://github.com/user-attachments/assets/5338aa84-e336-4e8c-a3c2-ffeef94f6f9e)
 
-Webpage "Solar System" Hier sind alle Planeten von unserem Solar System aufgelistet mit dazugehörigen Attributen, Bilder usw
+Webpage "Solar System" Hier sind alle Planeten von unserem Sonnensystem aufgelistet mit dazugehörigen Attributen, Bilder usw
 ![image](https://github.com/user-attachments/assets/085bfb48-ed00-4a38-98ad-57e3bed2b57a)
 
 
