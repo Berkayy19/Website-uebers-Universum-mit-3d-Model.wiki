@@ -63,6 +63,7 @@ Ich werde die Bilder von dem Mond selber Fotografieren, dabei muss ich auf folge
 2. Gute Kamera Einstellungen (Beleuchtung austellen)
 3. Tripod kaufen
 4. Guter Nachthimmel
+5. Alle Mond-Zyklus Darstellungen
 
 ![image](https://github.com/user-attachments/assets/7a3abfbf-9861-4dab-9ff2-d4d2ee7edf34)
 
