@@ -22,7 +22,7 @@ Webpage "Solar System" Hier sind alle Planeten von unserem Sonnensystem aufgelis
 
 ## 3 Videoplanung
 
-Das 2. Video wird ein Zeitraffer von einem Vollmond sein, dabei muss ich auf folgendes achten.
+Das 1. Video wird ein Zeitraffer von einem Vollmond sein, dabei muss ich auf folgendes achten.
 1. Klarer Himmel
 2. Vollmond
 3. Belichtung aufstellen um möglichst schönen Himmel zu bekommen.
@@ -33,7 +33,7 @@ Das 2. Video wird ein Zeitraffer von einem Vollmond sein, dabei muss ich auf fol
 
 
 
-Ich plane wie ich mein Video drehen will und mit was. Ich habe mich mit einer App auf dem Desktop entschieden. Ich benutze die App SpaceEngine auf Steam, ich zoome vom Universum bis zur Erde und nehme es mit einem Aufnahmeprogramm wie Geforce Now auf. Dabei muss ich auf folgendes aufpassen, 
+Für das 2. Video habe ich mich mit einer App auf dem Desktop entschieden. Ich benutze die App SpaceEngine auf Steam, ich zoome vom Universum bis zur Erde und nehme es mit einem Aufnahmeprogramm wie Geforce Now auf. Dabei muss ich auf folgendes aufpassen, 
 1. Die Erde muss zentriert sein.
 2. Alle HUDS müssen ausgeschaltet sein
 3. Die Grafik muss auf Ultra gestellt sein
