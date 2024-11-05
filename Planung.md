@@ -67,5 +67,12 @@ Ich werde die Bilder von dem Mond selber Fotografieren, dabei muss ich auf folge
 ![image](https://github.com/user-attachments/assets/7a3abfbf-9861-4dab-9ff2-d4d2ee7edf34)
 
 
+Ausserdem nehme ich auch Fotos von der SpaceEngine App, wie von dem Planeten usw. 
+Hier ist ein Foto von Mars mit SpaceEngine aufgenommen
+
+![image](https://github.com/user-attachments/assets/332ea32f-ee7b-4ef9-b68b-c5e1cfd50e8f)
+
+
+
 
 
