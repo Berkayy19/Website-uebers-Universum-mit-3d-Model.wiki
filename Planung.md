@@ -24,7 +24,26 @@ Webpage "Solar System" Hier sind alle Planeten von unserem Sonnensystem aufgelis
 
 
 ## 3 Videoplanung
-Ich plane wie ich mein Video drehen will und mit was. Ich habe mich mit einer App auf dem Desktop entschieden. Ich benutze die App SpaceEngine auf Steam, ich zoome vom Universum bis zur Erde und nehme es mit einem Aufnahmeprogramm wie Geforce Now auf. Schlussendlich schneide ich das Video mit Microsoft Clipchamp
+Ich plane wie ich mein Video drehen will und mit was. Ich habe mich mit einer App auf dem Desktop entschieden. Ich benutze die App SpaceEngine auf Steam, ich zoome vom Universum bis zur Erde und nehme es mit einem Aufnahmeprogramm wie Geforce Now auf. Dabei muss ich auf folgendes aufpassen, 
+1. Die Erde muss zentriert sein.
+2. Alle HUDS müssen ausgeschaltet sein
+3. Die Grafik muss auf Ultra gestellt sein
+4. Einen Optimalen weg suchen wo möglichst viele Interessante Dinge im Weltall zu sehen sind
+
+![image](https://github.com/user-attachments/assets/576a52cc-be8b-419f-b804-14c7020d31ad)
+
+Schlussendlich schneide ich das Video mit Microsoft Clipchamp.
+
+Das 2. Video wird ein Zeitraffer von einem Vollmond sein, dabei muss ich auf folgendes achten.
+1. Klarer Himmel
+2. Vollmond
+3. Belichtung aufstellen um möglichst schönen Himmel zu bekommen.
+4. Tripod kaufen und gut aufstellen
+5. Keine Diebe die mein Handy klauen
+
+![image](https://github.com/user-attachments/assets/a98f0e8e-9f39-408c-853e-2602730279d3)
+
+
 
 ## 4 Erstellung des Videos
 Das Video wird gefilmt und geschnitten. Danach kommen Musik, Texte und Effekte hinzu, damit das Video am Ende genau so aussieht, wie geplant.
