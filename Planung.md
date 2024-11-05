@@ -3,9 +3,6 @@
 |     1               |     Planung                       |
 |     2               |     Wireframe                     |
 |     3               |     Videoplanung                  |
-|     4               |     Erstellung des Videos         |
-|     5               |     Website Planung               |
-|     6               |     Erstellung der Website        |
 
 ## 1 Planung
 In der Planung lege ich fest, was ich genau machen soll. Ich mache eine Website zu unserem Solarsystem und der Erde mit einem Video. Ausserdem will ich ein 3d Model der Erde in meiner Website implementieren.
@@ -24,15 +21,6 @@ Webpage "Solar System" Hier sind alle Planeten von unserem Sonnensystem aufgelis
 
 
 ## 3 Videoplanung
-Ich plane wie ich mein Video drehen will und mit was. Ich habe mich mit einer App auf dem Desktop entschieden. Ich benutze die App SpaceEngine auf Steam, ich zoome vom Universum bis zur Erde und nehme es mit einem Aufnahmeprogramm wie Geforce Now auf. Dabei muss ich auf folgendes aufpassen, 
-1. Die Erde muss zentriert sein.
-2. Alle HUDS müssen ausgeschaltet sein
-3. Die Grafik muss auf Ultra gestellt sein
-4. Einen Optimalen weg suchen wo möglichst viele Interessante Dinge im Weltall zu sehen sind
-
-![image](https://github.com/user-attachments/assets/576a52cc-be8b-419f-b804-14c7020d31ad)
-
-Schlussendlich schneide ich das Video mit Microsoft Clipchamp.
 
 Das 2. Video wird ein Zeitraffer von einem Vollmond sein, dabei muss ich auf folgendes achten.
 1. Klarer Himmel
@@ -45,11 +33,13 @@ Das 2. Video wird ein Zeitraffer von einem Vollmond sein, dabei muss ich auf fol
 
 
 
-## 4 Erstellung des Videos
-Das Video wird gefilmt und geschnitten. Danach kommen Musik, Texte und Effekte hinzu, damit das Video am Ende genau so aussieht, wie geplant.
+Ich plane wie ich mein Video drehen will und mit was. Ich habe mich mit einer App auf dem Desktop entschieden. Ich benutze die App SpaceEngine auf Steam, ich zoome vom Universum bis zur Erde und nehme es mit einem Aufnahmeprogramm wie Geforce Now auf. Dabei muss ich auf folgendes aufpassen, 
+1. Die Erde muss zentriert sein.
+2. Alle HUDS müssen ausgeschaltet sein
+3. Die Grafik muss auf Ultra gestellt sein
+4. Einen Optimalen weg suchen wo möglichst viele Interessante Dinge im Weltall zu sehen sind
 
-## 5 Website Planung
-Ich habe bereits eine Skizze auf Draw.io und ich überlege wie ich es mit React umsetzen will.
+![image](https://github.com/user-attachments/assets/576a52cc-be8b-419f-b804-14c7020d31ad)
 
-## 6 Erstellung der Website
-Ich erstelle die Website. Und der Fortschritt wird im Journal aufgezeichnet.
+Schlussendlich schneide ich das Video mit Microsoft Clipchamp.
+
