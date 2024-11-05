@@ -11,16 +11,20 @@ In der Planung lege ich fest, was ich genau machen soll. Ich mache eine Website 
 Ich mache das Wireframe auf Draw.io, ich mache eine Skizze zu jeder Seite meiner Website
 
 Webpage "Galaxy" in der man vom Universum bis zur Erde hereinzoomen kann 
+
 ![image](https://github.com/user-attachments/assets/700e19f4-6963-43b2-a125-f377db689a8a)
 
 Webpage "Erde" Hier hat es ein 3d Model der Erde, man kann es auch rotieren 
+
 ![image](https://github.com/user-attachments/assets/5338aa84-e336-4e8c-a3c2-ffeef94f6f9e)
 
 Webpage "Solar System" Hier sind alle Planeten von unserem Sonnensystem aufgelistet mit Attributen und Bilder
+
 ![image](https://github.com/user-attachments/assets/085bfb48-ed00-4a38-98ad-57e3bed2b57a)¨
 
 Webpage "Moon" Hier sind alle Phasen vom Mond-Zyklus aufgelistet und erklärt. Ich habe hier auch das Video mit 
 dem Zeitraffer
+
 ![image](https://github.com/user-attachments/assets/0ac498d6-7580-466f-bed7-70741b3ba621)
 
 
