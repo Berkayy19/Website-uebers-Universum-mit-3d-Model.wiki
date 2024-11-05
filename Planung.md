@@ -3,6 +3,7 @@
 |     1               |     Planung                       |
 |     2               |     Wireframe                     |
 |     3               |     Videoplanung                  |
+|     4               |     Bilderplanung                  |
 
 ## 1 Planung
 In der Planung lege ich fest, was ich genau machen soll. Ich mache eine Website zu unserem Solarsystem und der Erde mit einem Video. Ausserdem will ich ein 3d Model der Erde in meiner Website implementieren.
@@ -14,13 +15,16 @@ Webpage "Galaxy" in der man vom Universum bis zur Erde hereinzoomen kann
 
 ![image](https://github.com/user-attachments/assets/700e19f4-6963-43b2-a125-f377db689a8a)
 
+
 Webpage "Erde" Hier hat es ein 3d Model der Erde, man kann es auch rotieren 
 
 ![image](https://github.com/user-attachments/assets/5338aa84-e336-4e8c-a3c2-ffeef94f6f9e)
 
+
 Webpage "Solar System" Hier sind alle Planeten von unserem Sonnensystem aufgelistet mit Attributen und Bilder
 
 ![image](https://github.com/user-attachments/assets/085bfb48-ed00-4a38-98ad-57e3bed2b57a)¨
+
 
 Webpage "Moon" Hier sind alle Phasen vom Mond-Zyklus aufgelistet und erklärt. Ich habe hier auch das Video mit 
 dem Zeitraffer
@@ -51,4 +55,17 @@ Für das 2. Video habe ich mich mit einer App auf dem Desktop entschieden. Ich b
 ![image](https://github.com/user-attachments/assets/576a52cc-be8b-419f-b804-14c7020d31ad)
 
 Schlussendlich schneide ich das Video mit Microsoft Clipchamp.
+
+
+## 4 Bilderplanung
+Ich werde die Bilder von dem Mond selber Fotografieren, dabei muss ich auf folgendes achten,
+1. Gute Kamera (iPhone 16 oder Handy von Schwester Samsung 21 Ultra)
+2. Gute Kamera Einstellungen (Beleuchtung austellen)
+3. Tripod kaufen
+4. Guter Nachthimmel
+
+![image](https://github.com/user-attachments/assets/7a3abfbf-9861-4dab-9ff2-d4d2ee7edf34)
+
+
+
 
