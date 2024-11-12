@@ -21,3 +21,6 @@ Ferien
 
 ## 22.10.2024
 Heute habe ich selbstständig React wieder angeschaut und habe selbst Projekte erstellt um wieder reinzukommen
+
+## 29.10.2024
+Heute habe ich das SpaceEngine 
