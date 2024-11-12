@@ -23,4 +23,10 @@ Ferien
 Heute habe ich selbstständig React wieder angeschaut und habe selbst Projekte erstellt um wieder reinzukommen
 
 ## 29.10.2024
-Heute habe ich das SpaceEngine 
+Heute habe ich das Programm noch genauer das Video geplant und mich mit dem Programm befasst. Ich weiss jetzt wie ich es machen werde
+
+## 05.11.2024
+Heute habe ich die Planung noch sauber fertig gemacht, alle Bilder und Videoplanungen fertig gemacht
+
+## 12.11.2024
+Heute habe ich das SpaceEngine Video gefilmt und geschnitten
