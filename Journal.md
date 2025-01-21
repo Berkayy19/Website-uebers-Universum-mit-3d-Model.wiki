@@ -52,12 +52,12 @@ Ich habe die Seite über den Mond fertiggestellt! Alle Bilder und das Video, die
 ## 31.12.2024
 Heute habe ich die Texte auf der Seite korrigiert und das Video verbessert. Die Texte sind jetzt klarer und lesbarer, was die gesamte Seite professioneller wirken lässt.
 
-## 07.12.2025
+## 07.01.2025
 Heute habe ich den Footer auf der Seite verbessert. Er sieht jetzt übersichtlicher und moderner aus. Ich habe Links hinzugefügt, die schnell zu den wichtigsten Bereichen der Seite führen, und das Design so angepasst, dass es besser zum Rest der Seite passt.
 
-## 14.12.2025
+## 14.01.2025
 Heute habe ich die letzten Verbesserungen an meinem Projekt gemacht. Alles sieht jetzt so aus, wie ich es mir vorgestellt habe, und funktioniert einwandfrei.
 
-## 21.12.2025
+## 21.01.2025
 Heute habe ich die README-Datei für GitHub erstellt und alle Inhalte noch einmal überarbeitet und korrigiert. Jetzt ist alles klar und verständlich beschrieben, damit jeder mein Projekt nachvollziehen kann. 
 
