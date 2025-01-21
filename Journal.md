@@ -60,6 +60,7 @@ Heute habe ich die letzten Verbesserungen an meinem Projekt gemacht. Alles sieht
 
 ## 21.01.2025
 Heute habe ich die README-Datei für GitHub erstellt und alle Inhalte noch einmal überarbeitet und korrigiert. Jetzt ist alles klar und verständlich beschrieben, damit jeder mein Projekt nachvollziehen kann. Und ausserdem habe ich Performance Test mit Google Lighthouse durchgeführt und das sind die Resultate. Die Performance ist nicht ausser dieser Welt aber das ist auch verständlich da ich grosse Dateien in dieser Website habe
+
 ![image](https://github.com/user-attachments/assets/9c4f1c23-0598-4b77-b6ba-a4666c77f9dc)
 
 
